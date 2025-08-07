@@ -1,0 +1,26 @@
+{
+  "name": "engprops",
+  "version": "1.0.0",
+  "description": "A Node.js application to fetch and display Caseware Cloud Engagement properties",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "engprops": "./index.js"
+  },
+  "keywords": [
+    "caseware",
+    "cloud",
+    "engagement",
+    "api",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}

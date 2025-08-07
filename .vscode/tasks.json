@@ -1,0 +1,30 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Engagement Properties Fetcher",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"index.js",
+				"${input:engagementId}",
+				"${input:bearerToken}"
+			],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	],
+	"inputs": [
+		{
+			"id": "engagementId",
+			"type": "promptString",
+			"description": "Enter the Engagement ID"
+		},
+		{
+			"id": "bearerToken",
+			"type": "promptString",
+			"description": "Enter the Bearer Token"
+		}
+	]
+}
